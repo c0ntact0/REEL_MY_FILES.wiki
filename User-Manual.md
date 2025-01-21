@@ -94,9 +94,9 @@ Starting with ReelMyFiles version 2023.1, it is possible to do multiple rename o
          alt="ReelOperationsTaskList">
     <figcaption>The Reel Operations Task List tab</figcaption>
 </figure>
-<br>
 
 <div align="justify">
+<br>
 
 In this tab it is possible to monitor the progress of the all Reel Operations tasks.
 
