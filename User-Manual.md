@@ -1,12 +1,17 @@
-<div align="justify">
 
 # Warning  
-
+<div align="center">
 <figure>
     <img src="manual/General.png"
-         alt="General">
+         alt="General"
+         width=80%
+         >
     <figcaption>The General tab</figcaption>
 </figure>
+</div>
+<div align="justify">
+
+</div>
 
 # Operation
 
@@ -19,5 +24,3 @@
 # Settings
 
 # Checksum operations and unique name generation
-
-</div>
