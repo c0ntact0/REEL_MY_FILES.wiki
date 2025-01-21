@@ -1,5 +1,10 @@
+<div align="justify">
 # Warning
-
+<figure>
+    <img src="/manual/General.png"
+         alt="General">
+    <figcaption>The General tab</figcaption>
+</figure>
 # Operation
 
 # Profiles
@@ -12,3 +17,4 @@
 
 # Checksum operations and unique name generation
 
+</div>
