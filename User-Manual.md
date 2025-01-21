@@ -1,7 +1,8 @@
 
 # Warning  
 <div align="justify">
-If you change the way or the algorithm for renaming files (see Settings), you should not use ReelMyFiles on a data source that will copy the data to a destination where there are already renamed files from the same data source, as the renamed files are duplicates.
+
+If you change the way or the algorithm for renaming files (see [Settings](User-Manual#settings)), you should not use ReelMyFiles on a data source that will copy the data to a destination where there are already renamed files from the same data source, as the renamed files are duplicates.
 </div><br>
 
 # Operation
