@@ -162,7 +162,7 @@ In the case of this application, checksums are made between two files (one-to-on
 
 <div align="justify">
 
-If the asset management protocol is coherent and avoids repetition of paths, the use of **From filepath+file modification** to create the unique name is recommended (see Settings).<br><br>
+If the asset management protocol is coherent and avoids repetition of paths, the use of **From filepath+file modification** to create the unique name is recommended (see [Settings](#settings)).<br><br>
 If you choose to use a hash of the file to generate the unique name, it is advisable to use the same algorithm for generating the name and for the checksum. This is because if the algorithms are the same, the hash generated for the name, from the source file, can be used in the checksum to compare with the hash generated from the destination file, thus avoiding the generation of a new hash of the source file, saving processing time.
 
 </div>
