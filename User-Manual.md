@@ -4,7 +4,7 @@
     <img src="manual/General.png"
          alt="General"
          width=80%>
-    <figcaption align="center">The General tab</figcaption>
+    <figcaption width=100%>The General tab</figcaption>
 </figure>
 <div align="justify">
 
