@@ -1,7 +1,7 @@
 <div align="justify">
 # Warning
 <figure>
-    <img src="/manual/General.png"
+    <img src="manual/General.png"
          alt="General">
     <figcaption>The General tab</figcaption>
 </figure>
