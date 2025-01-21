@@ -1,1 +1,4 @@
 REEL_MY_FILES.wiki.code-workspace
+*.docx
+*.pdf
+*.DS_Store
