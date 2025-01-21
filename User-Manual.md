@@ -110,7 +110,8 @@ The settings window can be accessed from the menu under Application->Settings...
 
 <figure align="center">
     <img src="manual/Settings.png"
-         alt="Settings">
+         alt="Settings"
+         width="100%">
     <figcaption>The Settings window</figcaption>
 </figure>
 
