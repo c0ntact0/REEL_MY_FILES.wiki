@@ -2,9 +2,8 @@
 # Warning  
 <figure align="center">
     <img src="manual/General.png"
-         alt="General"
-         width=80%>
-    <figcaption width=100%>The General tab</figcaption>
+         alt="General">
+    <figcaption>The General tab</figcaption>
 </figure>
 <div align="justify">
 
