@@ -13,6 +13,7 @@ If you change the way or the algorithm for renaming files (see Settings), you sh
 </figure>
 
 <div align="justify">
+<br>
 
 1. **Projects**: Projects are used to create profiles. When creating a profile, the name of the project that is selected is added to the profile name as a prefix, i.e.:
 
@@ -51,8 +52,8 @@ The creation of profiles and what they mean is left to the user's discretion. Th
          alt="Ingest Settings">
     <figcaption>The Ingest Settings tab</figcaption>
 </figure>
-<br>
 <div align="justify">
+<br>
 
 In the Ingest Settings tab, extensions and folders that the application will process can be added and removed. In the case of **Camera Folders**, it should be noted that this is the general list from which the folders to be used in each profile will be chosen.<br><br>
 These lists can be exported and imported from a JSON document. The document format is as follows (example):
