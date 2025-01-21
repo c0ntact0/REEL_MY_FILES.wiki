@@ -1,5 +1,4 @@
 ---
-hide:
-    - title
+title: What is ReelMyFiles?
 ---
 # What is ReelMyFiles?
