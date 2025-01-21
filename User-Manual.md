@@ -51,7 +51,7 @@ The creation of profiles and what they mean is left to the user's discretion. Th
          alt="Ingest Settings">
     <figcaption>The Ingest Settings tab</figcaption>
 </figure>
-
+<br>
 <div align="justify">
 
 In the Ingest Settings tab, extensions and folders that the application will process can be added and removed. In the case of **Camera Folders**, it should be noted that this is the general list from which the folders to be used in each profile will be chosen.<br><br>
@@ -94,7 +94,7 @@ Starting with ReelMyFiles version 2023.1, it is possible to do multiple rename o
          alt="ReelOperationsTaskList">
     <figcaption>The Reel Operations Task List tab</figcaption>
 </figure>
-
+<br>
 
 <div align="justify">
 
@@ -112,6 +112,7 @@ The settings window can be accessed from the menu under Application->Settings...
          alt="Settings">
     <figcaption>The Settings window</figcaption>
 </figure>
+<br>
 
 <div align="justify">
 
