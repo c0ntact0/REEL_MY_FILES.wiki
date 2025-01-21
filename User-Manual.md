@@ -47,11 +47,11 @@ The creation of profiles and what they mean is left to the user's discretion. Th
 
 # Ingest Settings
 
-<figure align="center">
+<p align="center">
     <img src="manual/IngestSettings.png"
          alt="Ingest Settings">
-    <figcaption>The Ingest Settings tab</figcaption>
-</figure>
+    <em>The Ingest Settings tab</em>
+</p>
 <div align="justify">
 <br>
 
@@ -90,11 +90,11 @@ Starting with ReelMyFiles version 2023.1, it is possible to do multiple rename o
 
 </div>
 
-<figure align="center">
+<p align="center">
     <img src="manual/ReelOperationsTasksList.png"
          alt="ReelOperationsTaskList">
-    <figcaption>The Reel Operations Task List tab</figcaption>
-</figure>
+    <em>The Reel Operations Task List tab</em>
+</p>
 
 <div align="justify">
 <br>
@@ -108,12 +108,12 @@ In this tab it is possible to monitor the progress of the all Reel Operations ta
 
 The settings window can be accessed from the menu under Application->Settings...
 
-<figure align="center">
+<p align="center">
     <img src="manual/Settings.png"
          alt="Settings"
          width="100%">
-    <figcaption>The Settings window</figcaption>
-</figure>
+    <em>The Settings window</em>
+</p>
 
 <div align="justify">
 <br>
