@@ -5,7 +5,6 @@
     <img src="manual/General.png"
          alt="General"
          width=80%>
-         
     <figcaption>The General tab</figcaption>
 </figure>
 </div>
