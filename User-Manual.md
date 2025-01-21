@@ -112,9 +112,9 @@ The settings window can be accessed from the menu under Application->Settings...
          alt="Settings">
     <figcaption>The Settings window</figcaption>
 </figure>
-<br>
 
 <div align="justify">
+<br>
 
 * **Console**
     * **Open console at startup**: opens the monitoring console when the application starts.
