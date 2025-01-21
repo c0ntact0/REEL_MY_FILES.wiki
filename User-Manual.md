@@ -6,11 +6,11 @@ If you change the way or the algorithm for renaming files (see Settings), you sh
 
 # Operation
 
-<figure align="center">
+<p align="center">
     <img src="manual/General.png"
          alt="General">
-</figure>
-    <figcaption align="center">The General tab</figcaption>
+    <em>The General tab</em>
+</p>
 
 <div align="justify">
 <br>
