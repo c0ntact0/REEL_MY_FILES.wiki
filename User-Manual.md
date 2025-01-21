@@ -5,6 +5,7 @@
          alt="General">
     <figcaption>The General tab</figcaption>
 </figure>
+
 <div align="justify">
 
 </div>
