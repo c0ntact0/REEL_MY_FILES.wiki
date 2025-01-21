@@ -9,8 +9,8 @@ If you change the way or the algorithm for renaming files (see Settings), you sh
 <figure align="center">
     <img src="manual/General.png"
          alt="General">
-    <figcaption align="center">The General tab</figcaption>
 </figure>
+    <figcaption align="center">The General tab</figcaption>
 
 <div align="justify">
 <br>
