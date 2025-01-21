@@ -1,10 +1,13 @@
 <div align="justify">
-# Warning
+
+# Warning  
+
 <figure>
     <img src="manual/General.png"
          alt="General">
     <figcaption>The General tab</figcaption>
 </figure>
+
 # Operation
 
 # Profiles
