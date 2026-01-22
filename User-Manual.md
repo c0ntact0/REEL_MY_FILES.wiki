@@ -26,7 +26,7 @@ If you change the way or the algorithm for renaming files (see [Settings](User-M
     1. **Rename Profile**: renames the profile. This does not affect the project associated with the profile.
     1. **Delete Profile**: deletes the profile.
     1. **Change Project**: assigns this profile to the project selected in the project list. To be able to change the project of a profile, the project filter must be turned off.
-    1. **Fileter by selected Project**: filters profiles by showing only profiles from the project selected in the project list.
+    1. **Filter by selected Project**: filters profiles by showing only profiles from the project selected in the project list.
 1. **Cameras**: Here you can select the type of source and which folders the application will look at when renaming files.
     1. **Use Camera Folders**
         * **Profile Cameras**: these are the folders related to cameras. These folders must exist somewhere in the source path for the application to decide what to do. There are two methods:
